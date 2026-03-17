@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>RouteManager Pro</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+<script>
+
+window.addEventListener("load", function () {
+
+    window.parent.postMessage({
+        hello: true,
+        who: "routemanager3"
+    }, "*");
+
+});
+
+</script>
+</head>
+
+<body>
+
+<h2>RouteManager Pro</h2>
+
+<div class="panel">
+
+<div class="section">
+<h3>Stops (click map to add)</h3>
+<ul id="stopList"></ul>
+<button id="clearStops">Clear Stops</button>
+</div>
+
+<div class="section">
+<button id="generateRoute">Generate Route</button>
+</div>
+
+<div class="section">
+<h3>Import Stops CSV</h3>
+<input type="file" id="csvFile">
+</div>
+
+<div class="section">
+<h3>Vehicles</h3>
+<select id="vehicleSelect"></select>
+<button id="trackVehicle">Track Vehicle</button>
+</div>
+
+<div class="section">
+<h3>Alerts</h3>
+<div id="alerts"></div>
+</div>
+
+</div>
+
+<script src="addin.js"></script>
+<script src="mapService.js"></script>
+<script src="planner.js"></script>
+<script src="routingService.js"></script>
+<script src="deviationDetector.js"></script>
+<script src="geotabApi.js"></script>
+<script src="vehicleTracker.js"></script>
+<script src="csvImport.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

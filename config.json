@@ -1,0 +1,16 @@
+{
+    "name": "routemanager3",
+    "supportEmail": "integrations@geotab.com",
+    "version": "1.1",
+    "items": [
+        {
+            "page": "map",
+            "title": "Route manager",
+            "noView": false,
+            "mapScript": {
+                "url": "https://mtoros14.github.io/routemanager3/index.html"
+            }
+        }
+    ],
+    "isSigned": false
+}
